@@ -1,0 +1,15 @@
+# Local credential/config files (never commit real credentials)
+.env
+.env.*
+!.env.example
+secrets.h
+config.local.*
+*.local.js
+*.local.h
+credentials*.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
