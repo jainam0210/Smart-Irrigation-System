@@ -7,6 +7,7 @@ config.local.*
 *.local.js
 *.local.h
 credentials*.json
+.specstory/
 
 # OS / editor noise
 .DS_Store
